@@ -1,0 +1,413 @@
+{
+  "id": "ep21",
+  "number": 21,
+  "title": "Episode 21",
+  "source": "Written by Clyde for Aubrey Semple's Connections, Nov 19, 2026 (original boards and questions)",
+  "superTimer": null,
+  "champion": null,
+  "challengers": [
+    {
+      "name": "Marisol Ortega",
+      "job": "A court stenographer",
+      "home": "Tucson, AZ"
+    },
+    {
+      "name": "Kwame Asante",
+      "job": "A city bus mechanic",
+      "home": "Newark, NJ"
+    },
+    {
+      "name": "Heather Lindqvist",
+      "job": "A wedding photographer",
+      "home": "Duluth, MN",
+      "alternate": true
+    }
+  ],
+  "games": [
+    {
+      "label": "Game 1",
+      "opening": {
+        "subject": "Rivers & Lakes",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "Which river flows north through Egypt and empties into the Mediterranean Sea?",
+            "a": "The Nile",
+            "note": ""
+          },
+          {
+            "secs": 10,
+            "q": "Which of the five Great Lakes is the only one entirely within the United States?",
+            "a": "Lake Michigan",
+            "note": "The other four border Canada."
+          },
+          {
+            "secs": 15,
+            "q": "The Mississippi River empties into which body of water?",
+            "a": "The Gulf of Mexico (Gulf of America)",
+            "note": "The U.S. government renamed it the Gulf of America in 2025; accept either."
+          },
+          {
+            "secs": 20,
+            "q": "What is the longest river in Europe?",
+            "a": "The Volga",
+            "note": "About 3,530 km, entirely in Russia."
+          },
+          {
+            "secs": 25,
+            "q": "Which lake on the border of Peru and Bolivia is often called the highest navigable lake in the world?",
+            "a": "Lake Titicaca",
+            "note": "About 3,810 m above sea level."
+          },
+          {
+            "secs": 30,
+            "q": "Which Siberian lake is the deepest lake in the world?",
+            "a": "Lake Baikal",
+            "note": "About 1,642 m at its deepest."
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Pasta Shapes",
+          "words": [
+            "Fusilli",
+            "Orzo",
+            "Penne",
+            "Rigatoni"
+          ]
+        },
+        {
+          "category": "Linger",
+          "words": [
+            "Dally",
+            "Dawdle",
+            "Lag",
+            "Tarry"
+          ]
+        },
+        {
+          "category": "___ Tie",
+          "words": [
+            "Black",
+            "Bow",
+            "Cable",
+            "Zip"
+          ]
+        },
+        {
+          "category": "___neck",
+          "words": [
+            "Bottle",
+            "Break",
+            "Crew",
+            "Rubber"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Game 2",
+      "opening": {
+        "subject": "New York Sports",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "Which New York baseball team plays its home games in the Bronx?",
+            "a": "The Yankees",
+            "note": ""
+          },
+          {
+            "secs": 10,
+            "q": "Which arena, billed as \"The World's Most Famous Arena,\" is home to the Knicks?",
+            "a": "Madison Square Garden",
+            "note": ""
+          },
+          {
+            "secs": 15,
+            "q": "The New York Giants and New York Jets play their home games in which state?",
+            "a": "New Jersey",
+            "note": "MetLife Stadium, East Rutherford, N.J."
+          },
+          {
+            "secs": 20,
+            "q": "Which Yankees first baseman, nicknamed \"The Iron Horse,\" called himself \"the luckiest man on the face of the earth\" in 1939?",
+            "a": "Lou Gehrig",
+            "note": "Yankee Stadium, July 4, 1939."
+          },
+          {
+            "secs": 25,
+            "q": "Which Giants quarterback was named Super Bowl MVP after both the 2007 and 2011 seasons?",
+            "a": "Eli Manning",
+            "note": "Super Bowls XLII and XLVI, both over New England."
+          },
+          {
+            "secs": 30,
+            "q": "Which Mets pitcher, nicknamed \"Tom Terrific,\" won three Cy Young Awards?",
+            "a": "Tom Seaver",
+            "note": "NL Cy Young 1969, 1973, 1975."
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Zodiac Signs",
+          "words": [
+            "Aries",
+            "Cancer",
+            "Leo",
+            "Virgo"
+          ]
+        },
+        {
+          "category": "___ Crab",
+          "words": [
+            "Blue",
+            "Hermit",
+            "Horseshoe",
+            "Spider"
+          ]
+        },
+        {
+          "category": "Loners",
+          "words": [
+            "Introvert",
+            "Lone Wolf",
+            "Outsider",
+            "Recluse"
+          ]
+        },
+        {
+          "category": "Add an S to the Front",
+          "words": [
+            "Now",
+            "Pear",
+            "Tar",
+            "Word"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Game 3",
+      "opening": {
+        "subject": "Words & Rhetoric",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "What do you call a word that reads the same forward and backward, like \"racecar\"?",
+            "a": "A palindrome",
+            "note": ""
+          },
+          {
+            "secs": 10,
+            "q": "What do you call a word formed from initials and said as a word, like NASA?",
+            "a": "An acronym",
+            "note": ""
+          },
+          {
+            "secs": 15,
+            "q": "What is the term for a word that imitates the sound it names, like \"buzz\" or \"sizzle\"?",
+            "a": "Onomatopoeia",
+            "note": ""
+          },
+          {
+            "secs": 20,
+            "q": "What figure of speech is a deliberate exaggeration, like \"I've told you a million times\"?",
+            "a": "Hyperbole",
+            "note": ""
+          },
+          {
+            "secs": 25,
+            "q": "In rhetoric, what Greek term names an appeal to the audience's emotions?",
+            "a": "Pathos",
+            "note": "Aristotle's three appeals: ethos, pathos, logos."
+          },
+          {
+            "secs": 30,
+            "q": "What do you call a word made by blending two others, like \"brunch\" or \"smog\"?",
+            "a": "A portmanteau",
+            "note": "Breakfast + lunch; smoke + fog."
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Musical Instruments",
+          "words": [
+            "Harp",
+            "Oboe",
+            "Tuba",
+            "Viola"
+          ]
+        },
+        {
+          "category": "Shakespeare Heroines",
+          "words": [
+            "Juliet",
+            "Ophelia",
+            "Portia",
+            "Rosalind"
+          ]
+        },
+        {
+          "category": "Organs",
+          "words": [
+            "Colon",
+            "Heart",
+            "Liver",
+            "Spleen"
+          ]
+        },
+        {
+          "category": "Punctuation Marks",
+          "words": [
+            "Comma",
+            "Dash",
+            "Hyphen",
+            "Period"
+          ]
+        }
+      ]
+    }
+  ],
+  "qualTiebreaker": {
+    "q": "What is the largest planet in our solar system?",
+    "a": "Jupiter"
+  },
+  "final": {
+    "opening": {
+      "subject": "Food Origins",
+      "questions": [
+        {
+          "secs": 5,
+          "q": "Sushi is most closely tied to the cuisine of which country?",
+          "a": "Japan",
+          "note": ""
+        },
+        {
+          "secs": 10,
+          "q": "Guacamole is made mainly from which fruit?",
+          "a": "Avocado",
+          "note": ""
+        },
+        {
+          "secs": 15,
+          "q": "Which Italian city is credited as the birthplace of the margherita pizza?",
+          "a": "Naples",
+          "note": "Traditionally dated to 1889."
+        },
+        {
+          "secs": 20,
+          "q": "The rice dish paella comes from which Spanish city and region?",
+          "a": "Valencia",
+          "note": ""
+        },
+        {
+          "secs": 25,
+          "q": "Which spice, harvested from the stigmas of a crocus flower, gives paella its golden color?",
+          "a": "Saffron",
+          "note": "Crocus sativus."
+        },
+        {
+          "secs": 30,
+          "q": "Which Peruvian dish features raw fish cured in lime or other citrus juice?",
+          "a": "Ceviche",
+          "note": "Declared part of Peru's national cultural heritage in 2004."
+        }
+      ]
+    },
+    "tiebreaker": {
+      "q": "What is the capital of Canada?",
+      "a": "Ottawa"
+    },
+    "board": [
+      {
+        "category": "Things With Scales",
+        "words": [
+          "Fish",
+          "Justice",
+          "Snake",
+          "Thermometer"
+        ]
+      },
+      {
+        "category": "Things With Keys",
+        "words": [
+          "Florida",
+          "Map",
+          "Piano",
+          "Typewriter"
+        ]
+      },
+      {
+        "category": "Things With Shells",
+        "words": [
+          "Egg",
+          "Pistachio",
+          "Taco",
+          "Turtle"
+        ]
+      },
+      {
+        "category": "Ends in a Do-Re-Mi Note",
+        "words": [
+          "Gorilla",
+          "Salami",
+          "Sofa",
+          "Tuxedo"
+        ]
+      }
+    ]
+  },
+  "super": {
+    "board": [
+      {
+        "category": "Shades of Red",
+        "words": [
+          "Brick",
+          "Cherry",
+          "Crimson",
+          "Scarlet"
+        ]
+      },
+      {
+        "category": "Gemstones",
+        "words": [
+          "Jade",
+          "Onyx",
+          "Opal",
+          "Ruby"
+        ]
+      },
+      {
+        "category": "Birds",
+        "words": [
+          "Cardinal",
+          "Finch",
+          "Robin",
+          "Wren"
+        ]
+      },
+      {
+        "category": "___ Tree",
+        "words": [
+          "Christmas",
+          "Family",
+          "Phone",
+          "Shoe"
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Original boards and questions by Clyde, fact-checked Nov 19, 2026. Every board has exactly one solution; the red herrings under each answer key are on purpose."
+  ],
+  "herrings": {
+    "Game 1": "BOW suggests bow-tie pasta (farfalle). ZIP is the opposite of the dawdling words.",
+    "Game 2": "CANCER is the crab sign; HERMIT is a loner; TAR becomes STAR (astrology). NOW becomes SNOW, another crab.",
+    "Game 3": "VIOLA is also Shakespeare's heroine in Twelfth Night; COLON is also punctuation.",
+    "Final": "MAP and PIANO have scales too; TURTLE has scales; PIANO, SCALES and SOFA hint at music.",
+    "Super": "RUBY and CARDINAL are shades of red; CHERRY is also a tree; ROBIN is red-breasted."
+  }
+}

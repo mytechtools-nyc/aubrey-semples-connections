@@ -1,0 +1,413 @@
+{
+  "id": "ep20",
+  "number": 20,
+  "title": "Episode 20",
+  "source": "Written by Clyde for Aubrey Semple's Connections, Nov 19, 2026 (original boards and questions)",
+  "superTimer": null,
+  "champion": null,
+  "challengers": [
+    {
+      "name": "Darnell Whitfield",
+      "job": "A middle school band director",
+      "home": "Columbus, OH"
+    },
+    {
+      "name": "Priya Raman",
+      "job": "A hospital pharmacist",
+      "home": "Raleigh, NC"
+    },
+    {
+      "name": "Colleen Murtagh",
+      "job": "A ferry deckhand",
+      "home": "Staten Island, NY",
+      "alternate": true
+    }
+  ],
+  "games": [
+    {
+      "label": "Game 1",
+      "opening": {
+        "subject": "New York City",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "Frederick Law Olmsted and Calvert Vaux designed which 843-acre park in Manhattan?",
+            "a": "Central Park",
+            "note": "Central Park Conservancy: 843 acres; Olmsted and Vaux's Greensward Plan (1858)."
+          },
+          {
+            "secs": 10,
+            "q": "Which New York City borough has the most residents?",
+            "a": "Brooklyn",
+            "note": "2020 Census: Brooklyn 2,736,074; Queens 2,405,464."
+          },
+          {
+            "secs": 15,
+            "q": "Which Lower Manhattan street, named for a barrier built by Dutch settlers, is home to the New York Stock Exchange?",
+            "a": "Wall Street",
+            "note": "Named for the 17th-century New Amsterdam wall; NYSE is at 11 Wall St."
+          },
+          {
+            "secs": 20,
+            "q": "Before the English took control in 1664, what was New York City called?",
+            "a": "New Amsterdam",
+            "note": "English seized New Amsterdam in 1664 and renamed it New York."
+          },
+          {
+            "secs": 25,
+            "q": "Which is the only New York City borough located mostly on the U.S. mainland?",
+            "a": "The Bronx",
+            "note": "The other boroughs are on islands (Manhattan, Staten Island, Long Island)."
+          },
+          {
+            "secs": 30,
+            "q": "Which narrow island in the East River, between Manhattan and Queens, was once called Blackwell's Island?",
+            "a": "Roosevelt Island",
+            "note": "Blackwell's Island, then Welfare Island (1921), renamed Roosevelt Island in 1973."
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Espresso Drinks",
+          "words": [
+            "Cortado",
+            "Latte",
+            "Macchiato",
+            "Mocha"
+          ]
+        },
+        {
+          "category": "Nonsense",
+          "words": [
+            "Baloney",
+            "Hogwash",
+            "Malarkey",
+            "Tripe"
+          ]
+        },
+        {
+          "category": "___ Bean",
+          "words": [
+            "Cocoa",
+            "Jelly",
+            "Kidney",
+            "String"
+          ]
+        },
+        {
+          "category": "Starts With a Farm Animal",
+          "words": [
+            "Coward",
+            "Goatee",
+            "Henchman",
+            "Rampart"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Game 2",
+      "opening": {
+        "subject": "Chemistry & the Elements",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "What is the chemical symbol for gold?",
+            "a": "Au",
+            "note": "From the Latin aurum."
+          },
+          {
+            "secs": 10,
+            "q": "Which gas makes up about 78 percent of Earth's atmosphere?",
+            "a": "Nitrogen",
+            "note": "Dry air: about 78% nitrogen, 21% oxygen."
+          },
+          {
+            "secs": 15,
+            "q": "Sodium chloride is better known by what everyday name?",
+            "a": "Table salt (salt)",
+            "note": "NaCl."
+          },
+          {
+            "secs": 20,
+            "q": "By mass, what is the most abundant element in Earth's crust?",
+            "a": "Oxygen",
+            "note": "About 46% of the crust by mass."
+          },
+          {
+            "secs": 25,
+            "q": "Which metal is the only one that is liquid at standard room temperature and pressure?",
+            "a": "Mercury",
+            "note": "The only metallic element liquid at standard conditions."
+          },
+          {
+            "secs": 30,
+            "q": "Marie and Pierre Curie named which element, discovered in 1898, after Marie's home country?",
+            "a": "Polonium",
+            "note": "Named for Poland."
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Steal",
+          "words": [
+            "Filch",
+            "Lift",
+            "Nab",
+            "Nick"
+          ]
+        },
+        {
+          "category": "___ Pot",
+          "words": [
+            "Chamber",
+            "Crock",
+            "Jack",
+            "Melting"
+          ]
+        },
+        {
+          "category": "Baby Animals",
+          "words": [
+            "Calf",
+            "Foal",
+            "Joey",
+            "Kit"
+          ]
+        },
+        {
+          "category": "Countries Minus Their Last Letter",
+          "words": [
+            "Chin",
+            "Cub",
+            "Malt",
+            "Tong"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Game 3",
+      "opening": {
+        "subject": "Famous Speeches",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "Martin Luther King Jr. gave his \"I Have a Dream\" speech on the steps of which Washington, D.C., memorial?",
+            "a": "The Lincoln Memorial",
+            "note": "March on Washington, Aug. 28, 1963."
+          },
+          {
+            "secs": 10,
+            "q": "Which president opened an 1863 speech with \"Four score and seven years ago\"?",
+            "a": "Abraham Lincoln",
+            "note": "The Gettysburg Address, Nov. 19, 1863."
+          },
+          {
+            "secs": 15,
+            "q": "Which president said \"Ask not what your country can do for you\" in his 1961 inaugural address?",
+            "a": "John F. Kennedy",
+            "note": "Inaugural address, Jan. 20, 1961."
+          },
+          {
+            "secs": 20,
+            "q": "Which British prime minister told Parliament in 1940, \"I have nothing to offer but blood, toil, tears and sweat\"?",
+            "a": "Winston Churchill",
+            "note": "House of Commons, May 13, 1940."
+          },
+          {
+            "secs": 25,
+            "q": "Which abolitionist is remembered for asking \"Ain't I a Woman?\" at an 1851 women's rights convention in Akron, Ohio?",
+            "a": "Sojourner Truth",
+            "note": "Ohio Women's Rights Convention, Akron, 1851."
+          },
+          {
+            "secs": 30,
+            "q": "Which Roman orator's speeches against Catiline open with \"How long, Catiline, will you abuse our patience?\"",
+            "a": "Cicero",
+            "note": "First Catilinarian Oration, 63 BC."
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Card Games",
+          "words": [
+            "Hearts",
+            "Rummy",
+            "Snap",
+            "Spades"
+          ]
+        },
+        {
+          "category": "Courageous",
+          "words": [
+            "Bold",
+            "Game",
+            "Gutsy",
+            "Plucky"
+          ]
+        },
+        {
+          "category": "___fish",
+          "words": [
+            "Cat",
+            "Gold",
+            "Star",
+            "Sword"
+          ]
+        },
+        {
+          "category": "Anagrams of One Another",
+          "words": [
+            "Arts",
+            "Rats",
+            "Tars",
+            "Tsar"
+          ]
+        }
+      ]
+    }
+  ],
+  "qualTiebreaker": {
+    "q": "How many players does each team have on the field in a standard soccer match?",
+    "a": "11"
+  },
+  "final": {
+    "opening": {
+      "subject": "Board Games",
+      "questions": [
+        {
+          "secs": 5,
+          "q": "In which board game do players buy properties like Boardwalk and Park Place?",
+          "a": "Monopoly",
+          "note": "U.S. edition property names."
+        },
+        {
+          "secs": 10,
+          "q": "How many squares are on a standard chessboard?",
+          "a": "64",
+          "note": "8 x 8."
+        },
+        {
+          "secs": 15,
+          "q": "Which chess piece moves in an L shape?",
+          "a": "The knight",
+          "note": ""
+        },
+        {
+          "secs": 20,
+          "q": "In the North American edition of Clue, what is the murder victim's name?",
+          "a": "Mr. Boddy (Dr. Black in the U.K.)",
+          "note": "Cluedo (U.K.) calls him Dr. Black."
+        },
+        {
+          "secs": 25,
+          "q": "Architect Alfred Mosher Butts invented which word game, first called Lexiko?",
+          "a": "Scrabble",
+          "note": "Lexiko (1931), then Criss-Crosswords, then Scrabble (1948)."
+        },
+        {
+          "secs": 30,
+          "q": "In backgammon, what is the six-sided die marked 2, 4, 8, 16, 32 and 64 called?",
+          "a": "The doubling cube",
+          "note": "Used to raise the stakes of a game."
+        }
+      ]
+    },
+    "tiebreaker": {
+      "q": "What is the only U.S. state whose name has just one syllable?",
+      "a": "Maine"
+    },
+    "board": [
+      {
+        "category": "Famous Ships",
+        "words": [
+          "Beagle",
+          "Bounty",
+          "Mayflower",
+          "Titanic"
+        ]
+      },
+      {
+        "category": "Dog Breeds",
+        "words": [
+          "Boxer",
+          "Husky",
+          "Pointer",
+          "Setter"
+        ]
+      },
+      {
+        "category": "Hint",
+        "words": [
+          "Clue",
+          "Inkling",
+          "Lead",
+          "Tip"
+        ]
+      },
+      {
+        "category": "Starts With a Body of Water",
+        "words": [
+          "Bayonet",
+          "Ponder",
+          "Season",
+          "Soundtrack"
+        ]
+      }
+    ]
+  },
+  "super": {
+    "board": [
+      {
+        "category": "Greek Letters",
+        "words": [
+          "Alpha",
+          "Delta",
+          "Gamma",
+          "Sigma"
+        ]
+      },
+      {
+        "category": "Watch Brands",
+        "words": [
+          "Casio",
+          "Omega",
+          "Rolex",
+          "Seiko"
+        ]
+      },
+      {
+        "category": "NATO Phonetic Alphabet",
+        "words": [
+          "Echo",
+          "Golf",
+          "Hotel",
+          "Tango"
+        ]
+      },
+      {
+        "category": "Starts With a Fish",
+        "words": [
+          "Bassoon",
+          "Carpet",
+          "Coda",
+          "Solemn"
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Original boards and questions by Clyde, fact-checked Nov 19, 2026. Every board has exactly one solution; the red herrings under each answer key are on purpose."
+  ],
+  "herrings": {
+    "Game 1": "HOGWASH starts with HOG and KIDNEY with KID (farm animals), but each is needed elsewhere. COCOA looks like a coffee-bar drink.",
+    "Game 2": "NICK, JACK, JOEY and KIT are all boys' names (not a group). JACK also means steal; CUB is a baby animal.",
+    "Game 3": "STAR is an anagram of ARTS/RATS/TARS/TSAR but belongs with the fish. GAME fish is a phrase too. HEARTS can mean courage.",
+    "Final": "POINTER is also a hint; BEAGLE is also a dog; LEAD is a dog's leash.",
+    "Super": "OMEGA is a Greek letter; ALPHA and DELTA are NATO code words too. CODA and BASSOON look like a music group."
+  }
+}

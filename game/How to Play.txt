@@ -1,0 +1,44 @@
+AUBREY SEMPLE'S CONNECTIONS - HOW TO PLAY
+Built by Clyde, Nov 19, 2026
+
+OPEN THE GAME
+Double-click "Aubrey Semple's Connections.html". It opens in your web browser (Chrome works best).
+Episodes 19, 20 and 21 are already inside. Your progress, the champion and the Super timer are
+saved in that browser on this computer, so a refresh never loses your spot.
+
+RUN THE SHOW (everything is on the host bar at the bottom)
+1. Contestants: the cast for the episode. Press Next (or the right arrow key).
+2. Qualifying, Games 1-3: read each Opening Connection question, then Correct (C) or Wrong (X).
+   Next shows the next question. After six, "Play the board" loads the 4x4 board with the seconds banked.
+   Press START (space bar) when the player is ready. Click four tiles, Submit (Enter).
+   Shuffle (S), Deselect (D). When time runs out, "Reveal answers" shows what was missed.
+3. Qualifying results: most connections goes on. Same number of connections: the faster time
+   to the last connection wins (if A made 2 in 30 seconds, B needs 2 in under 30). Dead even:
+   the qualifying tiebreaker question appears; click the winner on the host bar.
+   Click a player's status to change who advances by hand.
+4. Final Connection: head to head. Press 1 or 2 for who buzzed in, then C or X.
+   A wrong answer locks that player out of that question. N = no one got it.
+   A tie in seconds goes to a tiebreaker worth 5 seconds: first correct answer adds 5 seconds
+   and plays the board for $2,500 / $5,000 / $10,000 / $25,000. Three connections pays $10,000;
+   the $25,000 takes all four before time runs out.
+5. Super Connection: press the GO button (space) to start the prize board, then STOP (space).
+   Then the Super board: all four connections before time runs out, or nothing.
+6. Results: the winner is saved as champion. Next goes straight to the next episode.
+
+HOST TOOLS (top right)
+Host peek (H): shows each answer to you before it's revealed. Leave it off while recording.
+Sound (M), Full screen (F), Show setup: switch episodes, edit names, fix scores, change the
+Super timer, see the show log, retired champions and the answer key.
+Undo (U) takes back the last step at any point before the results are saved.
+
+HOUSE RULES BUILT IN
+- Opening Connection ladder: 5, 10, 15, 20, 25, 30 seconds (105 max).
+- Super prize board: 15 spaces (5 x $5,000, 4 x $10,000, 3 x $25,000, 2 x $50,000, 1 x $100,000).
+- Super timer: 30 seconds, plus 5 after every miss, back to 30 after a win.
+- Five wins in a row: Grand Champion, total doubled, retires.
+
+FOLDERS
+Host Sheets: one PDF per episode with every question, answer and board key.
+Episode Files: the episode data. To play in another browser, use Show setup > Add an episode.
+New episodes: ask Clyde (/gameshows-aubrey-semples-connections) to write one, or to import
+your Drive prep docs (Puzzle Sheets, Opening Connection Q&A, Contestant Card).

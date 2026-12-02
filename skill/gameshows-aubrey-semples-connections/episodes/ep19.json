@@ -1,0 +1,386 @@
+{
+  "id": "ep19",
+  "number": 19,
+  "title": "Episode 19",
+  "source": "Aubrey's Google Drive prep docs (Puzzle Sheets, Opening Connection Questions & Answers Rev. 11/16/26, Contestant Card)",
+  "superTimer": 30,
+  "champion": null,
+  "challengers": [
+    {
+      "name": "Betty Hawkins",
+      "job": "A former comptroller",
+      "home": "Wichita, KS"
+    },
+    {
+      "name": "Regina Dewitt",
+      "job": "A COO (startup)",
+      "home": "Chicago, IL"
+    },
+    {
+      "name": "Robert Minich",
+      "job": "A therapeutic recreation specialist",
+      "home": "Anaheim, CA"
+    }
+  ],
+  "games": [
+    {
+      "label": "Game 1",
+      "opening": {
+        "subject": "Outer Space & Astronomy",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "Which planet in our solar system is famous for its prominent rings?",
+            "a": "Saturn"
+          },
+          {
+            "secs": 10,
+            "q": "What is the name of the galaxy that contains our solar system?",
+            "a": "The Milky Way"
+          },
+          {
+            "secs": 15,
+            "q": "Which dwarf planet was formerly classified as the ninth planet?",
+            "a": "Pluto"
+          },
+          {
+            "secs": 20,
+            "q": "What is the name of the force that keeps planets in orbit around the Sun?",
+            "a": "Gravity"
+          },
+          {
+            "secs": 25,
+            "q": "Which planet has the shortest day, rotating once every 10 hours?",
+            "a": "Jupiter"
+          },
+          {
+            "secs": 30,
+            "q": "What do you call a star that suddenly increases in brightness and explodes?",
+            "a": "Supernova"
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Clandestine",
+          "words": [
+            "Cloak-And-Dagger",
+            "Covert",
+            "Hush-Hush",
+            "Top Secret"
+          ]
+        },
+        {
+          "category": "British Potato Dishes",
+          "words": [
+            "Bubble and Squeak",
+            "Chips",
+            "Jacket Potato",
+            "Mash"
+          ]
+        },
+        {
+          "category": "Heraldic Achievements",
+          "words": [
+            "Coat of Arms",
+            "Crest",
+            "Helmet",
+            "Shield"
+          ]
+        },
+        {
+          "category": "Ending in Modal Auxiliary Verbs",
+          "words": [
+            "Cape May",
+            "Free Will",
+            "Grape Must",
+            "Tin Can"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Game 2",
+      "opening": {
+        "subject": "Clothing & Accessories",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "What heavy denim trousers were originally created for miners?",
+            "a": "Jeans"
+          },
+          {
+            "secs": 10,
+            "q": "What type of footwear is designed specifically for ballet dancers?",
+            "a": "Pointe shoes"
+          },
+          {
+            "secs": 15,
+            "q": "What traditional Scottish garment resembles a pleated knee-length skirt?",
+            "a": "Kilt"
+          },
+          {
+            "secs": 20,
+            "q": "What fabric is produced by the larvae of certain moths?",
+            "a": "Silk"
+          },
+          {
+            "secs": 25,
+            "q": "What wide-brimmed straw hat originated in Ecuador, despite its name?",
+            "a": "Panama hat"
+          },
+          {
+            "secs": 30,
+            "q": "What type of necktie is pre-tied and fastens around the collar?",
+            "a": "Bow tie (or Clip-on tie)"
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Kinds of Rice",
+          "words": [
+            "Brown",
+            "Jasmine",
+            "Sticky",
+            "Sushi"
+          ]
+        },
+        {
+          "category": "Gummy Bear Descriptors",
+          "words": [
+            "Colorful",
+            "Gummy",
+            "Sugary",
+            "Ursine"
+          ]
+        },
+        {
+          "category": "Savory Stuffed Pastries",
+          "words": [
+            "Empanada",
+            "Fatayer",
+            "Pasty",
+            "Samosa"
+          ]
+        },
+        {
+          "category": "Disney Princesses Minus Last Letter",
+          "words": [
+            "Arie",
+            "Bell",
+            "Moan",
+            "Ray"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Game 3",
+      "opening": {
+        "subject": "Famous Dogs & Fictional Pets",
+        "questions": [
+          {
+            "secs": 5,
+            "q": "What is the name of Charlie Brown’s pet beagle?",
+            "a": "Snoopy"
+          },
+          {
+            "secs": 10,
+            "q": "Which cartoon dog solves mysteries alongside a group of teenagers?",
+            "a": "Scooby-Doo"
+          },
+          {
+            "secs": 15,
+            "q": "What is the name of Dorothy’s little dog in The Wizard of Oz?",
+            "a": "Toto"
+          },
+          {
+            "secs": 20,
+            "q": "Which giant red dog is the star of a popular children's book series?",
+            "a": "Clifford"
+          },
+          {
+            "secs": 25,
+            "q": "What breed of dog is famous for rescuing travelers in the Swiss Alps?",
+            "a": "St. Bernard"
+          },
+          {
+            "secs": 30,
+            "q": "What is the name of Mickey Mouse’s loyal yellow pet dog?",
+            "a": "Pluto"
+          }
+        ]
+      },
+      "board": [
+        {
+          "category": "Painting Media",
+          "words": [
+            "Acrylic",
+            "Gouache",
+            "Oil",
+            "Tempera"
+          ]
+        },
+        {
+          "category": "Esprit",
+          "words": [
+            "Gusto",
+            "Panache",
+            "Verve",
+            "Vinegar"
+          ]
+        },
+        {
+          "category": "Starts Of Classic Hip-Hop Groups",
+          "words": [
+            "Beastie",
+            "Public",
+            "Run",
+            "Salt"
+          ]
+        },
+        {
+          "category": "Ghost ____",
+          "words": [
+            "Kitchen",
+            "Pepper",
+            "Town",
+            "Writer"
+          ]
+        }
+      ]
+    }
+  ],
+  "qualTiebreaker": {
+    "q": "What is the freezing point of water in degrees Fahrenheit?",
+    "a": "32 degrees",
+    "added": "Added by Clyde (the Drive docs have no qualifying tiebreaker)."
+  },
+  "final": {
+    "opening": {
+      "subject": "Breakfast Foods",
+      "questions": [
+        {
+          "secs": 5,
+          "q": "What round breakfast food is cooked in a patterned iron and topped with syrup?",
+          "a": "Waffle"
+        },
+        {
+          "secs": 10,
+          "q": "What dense, ring-shaped bread roll is boiled before being baked?",
+          "a": "Bagel"
+        },
+        {
+          "secs": 15,
+          "q": "What Mexican breakfast dish features fried eggs served over corn tortillas?",
+          "a": "Huevos rancheros"
+        },
+        {
+          "secs": 20,
+          "q": "What hot breakfast cereal is made from crushed or rolled oats?",
+          "a": "Oatmeal"
+        },
+        {
+          "secs": 25,
+          "q": "What classic brunch dish pairs poached eggs and Canadian bacon on an English muffin?",
+          "a": "Eggs Benedict"
+        },
+        {
+          "secs": 30,
+          "q": "What French term describes a savory baked dish made with eggs, cream, and pastry crust?",
+          "a": "Quiche"
+        }
+      ]
+    },
+    "tiebreaker": {
+      "q": "What is the largest ocean on Earth?",
+      "a": "The Pacific Ocean",
+      "added": "Added by Clyde (the Drive docs have no tiebreaker)."
+    },
+    "board": [
+      {
+        "category": "Bit Of Cereal",
+        "words": [
+          "Cluster",
+          "Flake",
+          "Loop",
+          "Puff"
+        ]
+      },
+      {
+        "category": "Associated With Hansel and Gretel",
+        "words": [
+          "Breadcrumb",
+          "Forest",
+          "Oven",
+          "Witch"
+        ]
+      },
+      {
+        "category": "Demi Moore Movies",
+        "words": [
+          "Disclosure",
+          "Ghost",
+          "Striptease",
+          "The Substance"
+        ]
+      },
+      {
+        "category": "Ending In Methods Of Transportation",
+        "words": [
+          "Incubus",
+          "Oscar",
+          "Quatrain",
+          "Situationship"
+        ]
+      }
+    ]
+  },
+  "super": {
+    "board": [
+      {
+        "category": "____ Table",
+        "words": [
+          "Dinner",
+          "Drafting",
+          "Round",
+          "Times"
+        ]
+      },
+      {
+        "category": "Pillar",
+        "words": [
+          "Pole",
+          "Post",
+          "Shaft",
+          "Stake"
+        ]
+      },
+      {
+        "category": "To Invoke",
+        "words": [
+          "Betray",
+          "Display",
+          "Express",
+          "Register"
+        ]
+      },
+      {
+        "category": "Kinds of Lizards",
+        "words": [
+          "Basilisk",
+          "Dragon",
+          "Monitor",
+          "Skink"
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Game 2 word: 'Empandada' corrected to 'Empanada'",
+    "Game 3 category: 'Espirit' corrected to 'Esprit'",
+    "Both tiebreaker questions (qualifying and Final) were added by Clyde; the Drive docs don't include them."
+  ],
+  "herrings": {}
+}
